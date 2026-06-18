@@ -4,7 +4,7 @@
 using namespace std;
 
 int verifica_pontuacao(char palpite[], string times) {
-    int gols_time_1 = palpite[0] - '0'; // '0' -> 48
+    int gols_time_1 = palpite[0] - '0'; // '0' -> 48 4948
     int gols_time_2 = palpite[2] - '0'; // '0' -> 48
 
     // cout << "Gols time 1: " << gols_time_1 << endl;
@@ -13,8 +13,8 @@ int verifica_pontuacao(char palpite[], string times) {
     if (times == "BRA x EGT") {
         // time 1 - BRA
         // time 2 - EGT
-        if ( (gols_time_1 == 2) && (gols_time_2 == 0) ) {
-            // acertou o placar de BRA 2 x 0 EGT
+        if ( (gols_time_1 == 3) && (gols_time_2 == 0) ) {
+            // acertou o placar de BRA 3 x 0 EGT
             cout << "Acertou o placar, +10 pontos\n";
             return 10;
         } else if ( gols_time_1 > gols_time_2){
@@ -25,30 +25,30 @@ int verifica_pontuacao(char palpite[], string times) {
     } else if (times == "RSA x MAR") {
         // time 1 - RSA
         // time 2 - MAR
-        if ( (gols_time_1 == 1) && (gols_time_2 == 3) ) {
-            // acertou o placar de RSA 1 x 3 MAR
+        if ( (gols_time_1 == 1) && (gols_time_2 == 1) ) {
+            // acertou o placar de RSA 1 x 1 MAR
             cout << "Acertou o placar, +10 pontos\n";
             return 10;
-        } else if ( gols_time_2 > gols_time_1){
-            // acertou ganhador - time 2 - MAR
-            cout << "Acertou o ganhador, +5 pontos\n";
-            return 5;
         }
         
     } else if (times == "FRA x ARG") {
         // time 1 - FRA
         // time 2 - ARG
-        if ( (gols_time_1 == 3) && (gols_time_2 == 3) ) {
-            // acertou o placar de FRA 3 x 3 ARG
+        if ( (gols_time_1 == 1) && (gols_time_2 == 2) ) {
+            // acertou o placar de FRA 1 x 2 ARG
             cout << "Acertou o placar, +10 pontos\n";
             return 10;
+        } else if ( gols_time_2 > gols_time_1){
+            // acertou ganhador - time 2 - ARG
+            cout << "Acertou o ganhador, +5 pontos\n";
+            return 5;
         }
 
     } else if (times == "GER x COS") {
         // time 1 - GER
         // time 2 - COS
-        if ( (gols_time_1 == 4) && (gols_time_2 == 1) ) {
-            // acertou o placar de GER 4 x 1 COS
+        if ( (gols_time_1 == 4) && (gols_time_2 == 2) ) {
+            // acertou o placar de GER 4 x 2 COS
             cout << "Acertou o placar, +10 pontos\n";
             return 10;
         } else if ( gols_time_1 > gols_time_2){
